@@ -19,7 +19,7 @@
 
 ![cmd5](https://github.com/Nifalnasar/netwrk/assets/141356053/bb761af9-d39d-4f4e-ac02-c3c5abfc8adc)
 
-6.-"ipconfig /displaydns" shows the DNS resolver cache of your system 
+6."ipconfig /displaydns" shows the DNS resolver cache of your system 
 
 ![cmd-6-1](https://github.com/Nifalnasar/netwrk/assets/141356053/02a55690-357e-417e-bb95-57e6e47b0109)
 
@@ -35,12 +35,15 @@
 
 7."ipconfig /registerdns" registers all DHCP leases and re-registers DNS names for all your system's network adapters.
 
+![cmd 7](https://github.com/Nifalnasar/netwrk/assets/141356053/04c23443-9795-4920-ad8b-7561b3ef13f1)
 
 8."ipconfig /showclassid Adapter" This command displays the DHCP class ID for a specified adapter.
 
 ![cmd-8](https://github.com/Nifalnasar/netwrk/assets/141356053/ab6e9bd6-7448-47a7-8633-88870e1f99f9)
 
 9."ipconfig /setclassid Adapter" This command is used to modify the DHCP class id.
+
+![cmd 9](https://github.com/Nifalnasar/netwrk/assets/141356053/afec2b8d-de1a-4da3-89ba-a47ba63df454)
 
 10. "ipconfig /?"- it will display a brief overview of the command's syntax and the available command-line options, helping you understand how to use it to gather network-related information about your system.
 
@@ -82,8 +85,24 @@
 ![cmd-18](https://github.com/Nifalnasar/netwrk/assets/141356053/fa27ff12-f81e-42d0-abed-2e995ef80cff)
 ![cmd-18-2](https://github.com/Nifalnasar/netwrk/assets/141356053/91c08de4-fb2b-4698-9ef7-330264722cfd)
 
-19. 
+19.netstat -p: protocol may be any of the TCP UDP TCPv6 UDPv6
 
+![cmd-19](https://github.com/Nifalnasar/netwrk/assets/141356053/d0615bfe-707f-40d2-a200-1e70f7ef3cc5)
+
+20.netstat -s:
+
+![cmd-20-1](https://github.com/Nifalnasar/netwrk/assets/141356053/a488f3cc-edfb-4055-a0c3-dfe68c284d45)
+![cmd-20-2](https://github.com/Nifalnasar/netwrk/assets/141356053/a87b5c2f-7d1c-4939-84e0-fa1fab9ff96e)
+![cmd-20-3](https://github.com/Nifalnasar/netwrk/assets/141356053/43d3957a-2725-49b5-b283-9983e3041c8c)
+
+21.netstat -r: it display the content of IP routing table.
+
+![cmd-21-1](https://github.com/Nifalnasar/netwrk/assets/141356053/28e50a38-ddc4-45f8-aebf-27fe806753f4)
+![cmd-21-2](https://github.com/Nifalnasar/netwrk/assets/141356053/2504d561-b40e-4b5a-b91c-99d1b6f85473)
+
+22.arp -a An ARP cache is a collection of Address Resolution Protocol entries that are created when an IP address is resolved to a MAC address.
+
+![cmd-22](https://github.com/Nifalnasar/netwrk/assets/141356053/e53335fe-7d0d-4537-a5e5-78acb8339de1)
 
 
 
