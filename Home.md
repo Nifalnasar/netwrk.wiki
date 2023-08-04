@@ -1,0 +1,53 @@
+1."ipconfig" ("Internet Protocol configuration") is a console application program of some computer operating systems that displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol (DHCP) and Domain Name System (DNS) settings.
+
+![cmd1](https://github.com/Nifalnasar/netwrk/assets/141356053/6fb1e4b2-9bf5-46aa-9738-e09f2fb3fedf)
+
+2."ipconfig /all". All IP information for all network adapters in use by Windows will be displayed.
+
+![cmd2-1](https://github.com/Nifalnasar/netwrk/assets/141356053/e1219765-6299-4067-a50a-c6ae6b0af666)
+![cmd2-2](https://github.com/Nifalnasar/netwrk/assets/141356053/2723b205-fd1e-4732-a862-2a4053702537)
+
+3."ipconfig /renew" orders your DHCP client to renegotiate an IP address lease with the DHCP server on your router.
+
+![cmd3](https://github.com/Nifalnasar/netwrk/assets/141356053/80527a87-368b-47df-97d6-d7c54ac8d5f1)
+
+4."ipconfig /release" is executed to force the client to immediately give up its lease by sending the server a DHCP release notification.
+
+![cmd-4](https://github.com/Nifalnasar/netwrk/assets/141356053/a3098bbb-db4c-4078-8811-c03d0c2d69f7)
+
+5."ipconfig /flushdns" it clear any IP addresses or other DNS records from your cache
+
+![cmd5](https://github.com/Nifalnasar/netwrk/assets/141356053/bb761af9-d39d-4f4e-ac02-c3c5abfc8adc)
+
+6.-"ipconfig /displaydns" shows the DNS resolver cache of your system 
+
+![cmd-6-1](https://github.com/Nifalnasar/netwrk/assets/141356053/02a55690-357e-417e-bb95-57e6e47b0109)
+
+![cmd-6-2](https://github.com/Nifalnasar/netwrk/assets/141356053/b6e2538e-db35-4958-b8e6-5c4cf6efe2d3)
+
+![cmd-6-3](https://github.com/Nifalnasar/netwrk/assets/141356053/ed176b10-91cc-4e68-a8ad-a01de074aa7b)
+
+![cmd-6-4](https://github.com/Nifalnasar/netwrk/assets/141356053/d782705b-9161-4917-8962-bdc649e94739)
+
+![cmd-6-5](https://github.com/Nifalnasar/netwrk/assets/141356053/58eccc2c-3c1b-4106-8f60-553ae4f035b6)
+
+![cmd-6-6](https://github.com/Nifalnasar/netwrk/assets/141356053/7b5d61b9-4697-4806-bf6c-9aa0d9e4a068)
+
+7."ipconfig /registerdns" registers all DHCP leases and re-registers DNS names for all your system's network adapters.
+
+
+8."ipconfig /showclassid Adapter" This command displays the DHCP class ID for a specified adapter.
+
+![cmd-8](https://github.com/Nifalnasar/netwrk/assets/141356053/ab6e9bd6-7448-47a7-8633-88870e1f99f9)
+
+9."ipconfig /setclassid Adapter" This command is used to modify the DHCP class id.
+
+10. "ipconfig /?"- it will display a brief overview of the command's syntax and the available command-line options, helping you understand how to use it to gather network-related information about your system.
+
+![cmd-10-1](https://github.com/Nifalnasar/netwrk/assets/141356053/f33a73f7-c398-432b-a923-2b8908b5bf88)
+![cmd-10-2](https://github.com/Nifalnasar/netwrk/assets/141356053/7bb2c570-06b6-4648-ae74-f5e03895dc29)
+
+
+
+
+
