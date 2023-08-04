@@ -47,6 +47,48 @@
 ![cmd-10-1](https://github.com/Nifalnasar/netwrk/assets/141356053/f33a73f7-c398-432b-a923-2b8908b5bf88)
 ![cmd-10-2](https://github.com/Nifalnasar/netwrk/assets/141356053/7bb2c570-06b6-4648-ae74-f5e03895dc29)
 
+11.ping: used to troubleshoot connectivity, reachability, and name resolution.
+
+12.tracert: it is used to find no. of hops to reach the destination host.
+
+![cmd-12](https://github.com/Nifalnasar/netwrk/assets/141356053/9862ae08-e097-4d47-acc3-f87ca37c0bc5)
+
+13.nslookup: (also known as Name Server Lookup) Command Line utility helps to get the name server information of a particular host.
+
+![cmd-13](https://github.com/Nifalnasar/netwrk/assets/141356053/457e3309-dbcf-40f7-8f83-2d659bf031fd)
+
+14. netstat: Network statistics command is a networking tool used for troubleshooting and configuration, that can also serve as a monitoring tool for connections over the network.
+
+![cmd-14-1](https://github.com/Nifalnasar/netwrk/assets/141356053/e4d4fbf6-0e97-4f1a-ae6f-c49a965c4b1c)
+![cmd-14-2](https://github.com/Nifalnasar/netwrk/assets/141356053/1600fda5-14ed-4615-927b-c8c9c9f812a7)
+
+15. netstat -a: Display all active TCP connection.
+
+![cmd-15-1](https://github.com/Nifalnasar/netwrk/assets/141356053/7d79a760-a4c2-4039-b80c-27136e566eee)
+![cmd-15-2](https://github.com/Nifalnasar/netwrk/assets/141356053/0afca658-8c6c-44dd-bfb2-01e9a44276a8)
+![cmd-15-3](https://github.com/Nifalnasar/netwrk/assets/141356053/ddfec8ea-feda-4c02-9a74-2fe38fe9373d)
+
+16. netstat -e: Display ethernet statistics such as number of byte and packet sent and received.
+
+![cmd-16](https://github.com/Nifalnasar/netwrk/assets/141356053/6bb1cecc-389f-458b-9bc5-5297172721c0)
+
+17.netstat -n: it display address and port in numerical form
+
+![cmd-17-1](https://github.com/Nifalnasar/netwrk/assets/141356053/29cfd4ee-ac47-4cfa-b9f9-2f4581efa9ca)
+![cmd-17-2](https://github.com/Nifalnasar/netwrk/assets/141356053/abce9ccd-8f65-4e32-89cd-3498d87ea9dc)
+
+18. netstat -o: display TCP connection and includes the process ID for each connection
+
+![cmd-18](https://github.com/Nifalnasar/netwrk/assets/141356053/fa27ff12-f81e-42d0-abed-2e995ef80cff)
+![cmd-18-2](https://github.com/Nifalnasar/netwrk/assets/141356053/91c08de4-fb2b-4698-9ef7-330264722cfd)
+
+19. 
+
+
+
+
+
+
 
 
 
