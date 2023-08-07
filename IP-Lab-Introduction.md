@@ -53,7 +53,68 @@ Ans: Trace route commands helpful in finding exact path through which particular
             
            ![2 3](https://github.com/Nifalnasar/netwrk/assets/141356053/de1b4003-6bcd-42ab-bd30-ac06f1e9e6e5)
 
-**3. You have to read about NETSTAT from the manual page or help, before answering the below questions:**
+3. You have to read about NETSTAT from the manual page or help, before answering the
+   below questions:
+
+   A: Use netstat to display information about the routing table.
+      
+      ![3 a 1](https://github.com/Nifalnasar/netwrk/assets/141356053/b9ef5ccf-d221-4d68-b522-27463eb27dd6)
+      ![3 a b](https://github.com/Nifalnasar/netwrk/assets/141356053/90c78015-a87e-448a-bd3c-40fb9b48ce28)
+
+   B: Use netstat to display about ethernet statistics.
+      
+       netstat -e
+       ![3 b](https://github.com/Nifalnasar/netwrk/assets/141356053/de199944-1470-475c-9df7-4046c5ce1ecd)
+
+
+4. What is the purpose of NSLOOKUP? Answer the following questions below:
+   
+     Ans: NSLOOKUP (Name Server Lookup) is a command-line tool and network utility used to query Domain Name System (DNS) servers to retrieve information 
+        about domain names, IP addresses, and various DNS records.
+
+       A: Use nslookup to find out the internet address of the domain amrita.edu.
+          
+         ![4 a 11](https://github.com/Nifalnasar/netwrk/assets/141356053/05293262-ca36-4abd-9c8b-ac2477bdc497)
+
+       B: What is the mail exchanger for the domain google.com.
+           
+           The email exchanger for google.com is smtp.google.com
+            
+           ![4 2](https://github.com/Nifalnasar/netwrk/assets/141356053/2659e734-08bb-444a-b9f3-68427d127648)
+
+      C: What is the name server for amrita.edu.
+
+             I-AM-ELB-01-882940732.ap-south-1.elb.amazonaws.com
+           
+             ![4 3](https://github.com/Nifalnasar/netwrk/assets/141356053/ce49a840-f4f8-422e-ae5c-f94da7419b8a)
+
+
+5. What is ARP and RARP? Answer the following questions below:
+    
+   ARP, which stands for Address Resolution Protocol, is a networking protocol used to map an IP address to a physical (MAC) address within a local 
+   network. It plays a critical role in enabling communication between devices on the same subnet.
+  
+   RARP, or Reverse Address Resolution Protocol, is an older networking protocol that was used to obtain an IP address based on a known MAC address. 
+   Unlike ARP, which maps IP to MAC addresses, RARP maps MAC addresses to IP addresses.
+
+   a. Use arp command to find the gateway address and host systems hardware address.
+
+      ![5 1](https://github.com/Nifalnasar/netwrk/assets/141356053/c31d3f2b-f1d5-4437-bfba-8a13cd458eaa)
+
+   b. How do you find the arp entries for a particular interface?
+
+      ![5 2](https://github.com/Nifalnasar/netwrk/assets/141356053/a7b3d02d-4ef6-4a3b-bf09-559c1a62a57c)
+
+   c. How do delete an ARP entry.
+
+      ![5 3](https://github.com/Nifalnasar/netwrk/assets/141356053/8c9fa420-0cd7-43e6-914a-910b9a6fe139)
+
+   d. How do you add and arp entry in arp cache?
+
+     ![5 4](https://github.com/Nifalnasar/netwrk/assets/141356053/c1f75e2f-472c-43dd-8c23-35ce062d87e6)
+
+
+
 
 
   
