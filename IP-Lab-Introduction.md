@@ -63,7 +63,7 @@ Ans: Trace route commands helpful in finding exact path through which particular
 
     b. Use netstat to display about ethernet statistics.
 
-         ![3 b](https://github.com/Nifalnasar/netwrk/assets/141356053/4d483707-1f3b-49ba-9bfd-e84aacc07838)
+      ![3 b](https://github.com/Nifalnasar/netwrk/assets/141356053/e2f9d6a7-0088-483b-8ade-29334f653858)
 
 
 4. What is the purpose of NSLOOKUP? Answer the following questions below:
