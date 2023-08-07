@@ -53,18 +53,17 @@ Ans: Trace route commands helpful in finding exact path through which particular
             
            ![2 3](https://github.com/Nifalnasar/netwrk/assets/141356053/de1b4003-6bcd-42ab-bd30-ac06f1e9e6e5)
 
-3. You have to read about NETSTAT from the manual page or help, before answering the
-   below questions:
 
-   A: Use netstat to display information about the routing table.
-      
-      ![3 a 1](https://github.com/Nifalnasar/netwrk/assets/141356053/b9ef5ccf-d221-4d68-b522-27463eb27dd6)
-      ![3 a b](https://github.com/Nifalnasar/netwrk/assets/141356053/90c78015-a87e-448a-bd3c-40fb9b48ce28)
+3. You have to read about NETSTAT from the manual page or help, before answering the below questions:
+    a . Use netstat to display information about the routing table.
+        
+         ![3 a 1](https://github.com/Nifalnasar/netwrk/assets/141356053/4eceb3db-e1c7-4a62-8e1c-34ae1b16cbba)
+         
+         ![3 a b](https://github.com/Nifalnasar/netwrk/assets/141356053/82e1e960-62f6-4528-af0c-2f0b940ae86e)
 
-   B: Use netstat to display about ethernet statistics.
-      
-       netstat -e
-       ![3 b](https://github.com/Nifalnasar/netwrk/assets/141356053/de199944-1470-475c-9df7-4046c5ce1ecd)
+    b. Use netstat to display about ethernet statistics.
+
+         ![3 b](https://github.com/Nifalnasar/netwrk/assets/141356053/4d483707-1f3b-49ba-9bfd-e84aacc07838)
 
 
 4. What is the purpose of NSLOOKUP? Answer the following questions below:
