@@ -25,33 +25,36 @@ Ans: Pinging localhost We ping localhost generally for software testing purpose 
 
    ![1 3](https://github.com/Nifalnasar/netwrk/assets/141356053/c3da50a3-c2cc-4dca-86f4-027fd8be3ffa)
 
-**2. Read the Unix manual page for traceroute OR help for tracert. Experiment with the various options. Describe the three things that you found most **
-   **useful in the result. Answer the following question:**
-   
-Ans: Trace route commands helpful in finding exact path through which particular request is reaching from source to destination it helps in showing the 
-     no of hops and it helps to resolve the hosts find the round trip time etc.
 
-   **A. Try tracert over google.com.**
+2. Read the Unix manual page for traceroute OR help for tracert. Experiment with the various options. Describe the three things that you found most 
+   useful in the result. Answer the following question:
    
-   Ans: Trace route google.com
+   Ans: Trace route commands helpful in finding exact path through which particular request is reaching from source to destination it helps in showing 
+         the no of hops and it helps to resolve the hosts find the round trip time etc.
+
+      A: Try tracert over google.com
+   
+          Ans: Trace route google.com
      
-        ![2 1](https://github.com/Nifalnasar/netwrk/assets/141356053/e9a2c12b-d832-44d0-864c-4eac09637df9)
+          ![2 1](https://github.com/Nifalnasar/netwrk/assets/141356053/7501e29b-afcd-4a21-a4d0-d078d7b875a3)
+          
+           10 hops left to reach google.com
 
-         10 hops left to reach google.com
-
-  **  B. Type tracert -d google.com.**
+     B: Type tracert -d google.com
    
-   Ans: when first run traceroute on google.com
-        no of hops took reach google.com 10 hops.
+        Ans: when first run traceroute on google.com
         
-        ![2 2](https://github.com/Nifalnasar/netwrk/assets/141356053/1fa01cdb-0bd6-46b3-8f86-88538c9fefb0)
+              No of hops took reach google.com 10 hops.
+        
+               ![2 2](https://github.com/Nifalnasar/netwrk/assets/141356053/8b50431e-8b6d-405a-b196-710a98d2a135)
 
-     **B.2. Wait for a while and execute the same command again. Is the output the same as the first time? Observe and compare the difference and explain 
-             the reason**
+           B.2: Wait for a while and execute the same command again. Is the output the same as the first time? Observe and compare the difference and 
+                 explain the reason
 
-       Ans: After some time when run trace route we get same hop value.
+                Ans: After some time when run trace route we get same hop value.
             
-           ![2 3](https://github.com/Nifalnasar/netwrk/assets/141356053/de1b4003-6bcd-42ab-bd30-ac06f1e9e6e5)
+                 ![2 3](https://github.com/Nifalnasar/netwrk/assets/141356053/7c5d23fb-20e7-4159-9729-5ed98a7ea373)
+
 
 
 3. You have to read about NETSTAT from the manual page or help, before answering the below questions:
