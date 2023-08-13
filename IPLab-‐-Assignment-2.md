@@ -89,6 +89,58 @@ d. to add an arp entry in arpcache.
 
 6. TCP dump command.
 
+![6](https://github.com/Nifalnasar/netwrk/assets/141356053/88d0fa37-43dd-4b62-8cf8-30632a2f6dcb)
+
+a.
+
+![6a](https://github.com/Nifalnasar/netwrk/assets/141356053/3c7b817d-7d7c-4067-90c5-1ba673113a8b)
+
+![6b](https://github.com/Nifalnasar/netwrk/assets/141356053/51369e21-91bf-4e2a-a7c4-39eb445d9853)
+
+7. WIRESHARK
+
+1.
+
+![7](https://github.com/Nifalnasar/netwrk/assets/141356053/db9903eb-3456-406a-b956-8fb411e1388d)
+
+1.a,b,c
+
+![7a,b,c](https://github.com/Nifalnasar/netwrk/assets/141356053/46d58ade-efc8-462d-bf22-1ab38df5a2ea)
+
+2.a- *Name of the file : http://192.168.31.67/1.jpg *Type of the file : image/jpeg\r\n
+
+![7 2a](https://github.com/Nifalnasar/netwrk/assets/141356053/b422d8b6-f396-4aaa-913f-3d43c8f83ee3)
+
+2.b,c
+
+![7 2 bc](https://github.com/Nifalnasar/netwrk/assets/141356053/f96015f5-da32-4f6b-89a6-7606bf2aba88)
+
+3.a. Sensitive info- (CONVERSATION) Hi customer support team I would want to be as ... to clear this level. Could you help me with that . okay, Dont share this password with anyone. sure, L for Lazor m for masterbilt b for battlefield o for outthrust Thank you Alright thank you passwd:- LIMBO
+
+![7 3a](https://github.com/Nifalnasar/netwrk/assets/141356053/3e36a15a-bd15-490a-8908-968b2149bfc0)
+
+b.
+
+![7 3b](https://github.com/Nifalnasar/netwrk/assets/141356053/c7365630-103b-4046-bd54-372ad195d16d)
+
+4.
+
+![7 4](https://github.com/Nifalnasar/netwrk/assets/141356053/de52e48b-fd44-411d-9ad8-49873a4dac67)
+
+a.
+
+![7 4a](https://github.com/Nifalnasar/netwrk/assets/141356053/043af39c-310c-48e0-ae70-6c87d18c8596)
+
+b.
+
+![7 4ab](https://github.com/Nifalnasar/netwrk/assets/141356053/9eac3eaa-176c-46bf-9f18-76999e8c6710)
+![7 4b2](https://github.com/Nifalnasar/netwrk/assets/141356053/d2a6f5f2-2915-40fe-bb68-8a6090b5e7a2)
+
+c.
+
+![7 4c](https://github.com/Nifalnasar/netwrk/assets/141356053/81af9f33-b933-45cc-a3a2-f088cc8fcfa4)
+
+
 
 
 
