@@ -28,7 +28,61 @@
 
 7. No headers.
 
-8.
+8. No
+
+![8](https://github.com/Nifalnasar/netwrk/assets/141356053/fefde5af-3b09-485f-8723-b73e0929bf81)
+
+9. Yes , the server explicitly shows the content to wireshark when inspected the http 200 OK status code.
+
+![9](https://github.com/Nifalnasar/netwrk/assets/141356053/4e312d3b-98cb-4c3f-a642-2454a311e15d)
+
+10.
+
+![10](https://github.com/Nifalnasar/netwrk/assets/141356053/84c426f7-2d38-4524-b68a-3313dd9c0566)
+
+11. Status code=304 The server did not explicitly shown any content because nothing is modified to show.
+
+![11](https://github.com/Nifalnasar/netwrk/assets/141356053/ff9d2281-807c-4f05-a024-0dbc82d9288f)
+
+12. Two http get requests were sent. The packet with number 315 contains the GET message for the Bill of Rights.
+
+![12](https://github.com/Nifalnasar/netwrk/assets/141356053/b1855230-2348-409f-b423-3114fe4c429b)
+
+13.The packet 315 contains the status code 200 OK.
+
+14. Status code= 200 Response Phrase=400
+
+15. 2 TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights.
+
+![15](https://github.com/Nifalnasar/netwrk/assets/141356053/ba0d0fd1-dc3d-436d-9387-e6fd20e81407)
+
+16. Status code = 401 Response Phrase= Unauthorized
+
+![16](https://github.com/Nifalnasar/netwrk/assets/141356053/61f6e913-60e9-4721-9492-29ef40713d52)
+
+17. An authorization field is included in the http get request
+
+![17](https://github.com/Nifalnasar/netwrk/assets/141356053/ac27f47b-f2fa-4dbe-9edc-95e6a4e55ec4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
