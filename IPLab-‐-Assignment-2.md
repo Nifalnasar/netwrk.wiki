@@ -14,5 +14,34 @@ c. Pinging localhost (127.0.0.1) checks basic network connectivity and confirms 
 
 ![1c](https://github.com/Nifalnasar/netwrk/assets/141356053/d6093c2c-332d-4078-89dc-4a43cb8a9562)
 
+2. TRACERT
+
+Tracert provides the path, latency, and network hops data takes from your computer to a destination, aiding in network troubleshooting and identifying connectivity issues.
+
+a.
+
+![2a](https://github.com/Nifalnasar/netwrk/assets/141356053/2a0d3e9a-5471-45ed-809e-c4323a43f07c)
+
+b.
+
+![2b](https://github.com/Nifalnasar/netwrk/assets/141356053/fb910e7f-b9ce-4f4a-a6fa-bf47ce82e291)
+
+c. My machine is 12 hops away from google.com 2.There is difference in no. of hops (14) in the new command and difference in the ipv6 adresses.
+
+![2c](https://github.com/Nifalnasar/netwrk/assets/141356053/d96781a8-d1fc-4a86-82b3-b397a6b217ae)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
