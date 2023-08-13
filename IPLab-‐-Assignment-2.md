@@ -50,6 +50,55 @@ This command will show the Ethernet statistics, including the number of bytes an
 
 ![3b 4](https://github.com/Nifalnasar/netwrk/assets/141356053/1d9c2ef3-118d-47a7-b9f4-06d8ed591a04)
 
+4. Nslookum
+
+a. Nslookup is used to get DNS info such as domain names, ip adress,etc.
+
+![4a](https://github.com/Nifalnasar/netwrk/assets/141356053/e2781316-3985-4a11-b070-668af596b792)
+
+b. A Mail Exchanger (mx) is a type of dns record which is responsible for sending and receiving email messages in a particular domain.
+
+![4b](https://github.com/Nifalnasar/netwrk/assets/141356053/35dc3480-3968-4985-a6bc-7c53e5b07648)
+
+c. Name server of a domain is type of DNS records which include information such as the IP addresses of the domain's web servers, mail servers, subdomains, and other DNS-related settings.
+
+![4c](https://github.com/Nifalnasar/netwrk/assets/141356053/45aa5ef2-b1b7-42f4-9102-c93541a0f0df)
+
+
+5. ARP & RARP
+
+ARP stands for Address Resolution Protocol, the host's MAC address is fetched.
+
+RARP stands for Reverse Address Resolution Protocol, the host's MAC address is mapped to the host's IP address.
+
+a. Use arp command to find the gateway address and host systems hardware address.
+
+![5a](https://github.com/Nifalnasar/netwrk/assets/141356053/90f305d9-28ee-47cc-9442-6dfdd1c11893)
+
+b. To find arp interface for particular interface.
+
+![5b](https://github.com/Nifalnasar/netwrk/assets/141356053/8f1499d5-1633-4e0d-8203-abf63f710dc5)
+
+c. to delete an arp entry
+
+-arp -d 172.20.10.1
+
+d. to add an arp entry in arpcache.
+
+![5c](https://github.com/Nifalnasar/netwrk/assets/141356053/c5905fa4-865d-431e-b755-9bcc80e49402)
+
+6. TCP dump command.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
