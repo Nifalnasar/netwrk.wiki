@@ -30,6 +30,25 @@ c. My machine is 12 hops away from google.com 2.There is difference in no. of ho
 
 ![2c](https://github.com/Nifalnasar/netwrk/assets/141356053/d96781a8-d1fc-4a86-82b3-b397a6b217ae)
 
+3. Netstat:
+
+a.
+
+![3a 1](https://github.com/Nifalnasar/netwrk/assets/141356053/992b0e93-ae28-42e5-91b0-3fefdc6c581b)
+
+![3a 2](https://github.com/Nifalnasar/netwrk/assets/141356053/2983f5aa-1bd9-4f2a-b7ba-feb8106b0f49)
+
+b. netstat -e -s
+
+This command will show the Ethernet statistics, including the number of bytes and packets sent and received on each network interface, as well as per-protocol statistics, such as TCP, UDP, ICMP, and others.
+
+![3b 1](https://github.com/Nifalnasar/netwrk/assets/141356053/1028fd2c-c6dd-4f34-9465-89c603689156)
+
+![3b 2](https://github.com/Nifalnasar/netwrk/assets/141356053/4bdb80b4-b8c6-4856-b508-8e55f53e503e)
+
+![3b 3](https://github.com/Nifalnasar/netwrk/assets/141356053/713adaa5-ddc2-43f5-86bb-f4433a6f5c8e)
+
+![3b 4](https://github.com/Nifalnasar/netwrk/assets/141356053/1d9c2ef3-118d-47a7-b9f4-06d8ed591a04)
 
 
 
