@@ -1,4 +1,4 @@
-1 TCP
+1.Open the pcap file “tcp” in Wireshark to answer the following questions. 
 
 A. What is the IP address and TCP port number used by the client computer (source) that is 
 transferring the file to gaia.cs.umass.edu?
@@ -56,9 +56,40 @@ how you calculated this value.
 
 <img width="944" alt="1 i" src="https://github.com/Nifalnasar/netwrk/assets/141356053/9161df4b-25b5-4a83-81f0-ed9f1f3f1286">
 
+2. Open the pcap file “udp” in Wireshark to answer the following questions
 
+J. Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields.
 
+1. source port; 2. destination port; 3. length; 4. checksum
 
+<img width="959" alt="2 j" src="https://github.com/Nifalnasar/netwrk/assets/141356053/9a336adb-79fd-4166-b776-dbf48a3b0e91">
+
+K. By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
+
+The UDP header has a fixed length of 8 bytes. Each of these 4 header fields is 2 bytes long
+
+<img width="959" alt="2 k" src="https://github.com/Nifalnasar/netwrk/assets/141356053/8fc447da-28a6-4f9f-8d9f-fa88c1e1c794">
+
+L. The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+
+The length field specifies the number of bytes in the UDP segment (header plus data).
+
+<img width="959" alt="2,l" src="https://github.com/Nifalnasar/netwrk/assets/141356053/7d478059-cc0c-49da-b139-d4d6f111d9d0">
+
+M. What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
+
+The ip protocol number for UDP is 11 in hex and 17 in decimal value.
+
+<img width="960" alt="2 m" src="https://github.com/Nifalnasar/netwrk/assets/141356053/e4808570-b7bb-4d07-bf5b-a7bcc4f64a24">
+
+N. Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the 
+second packet). Describe the relationship between the port numbers in the two packets.
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet, and conversely the destination port of the UDP packet sent by the host is the same as the source port of the reply packet.
+
+<img width="956" alt="2n 1" src="https://github.com/Nifalnasar/netwrk/assets/141356053/ceb8b8c9-9083-4e05-88da-9a193e160aa5">
+
+<img width="960" alt="2 n,2" src="https://github.com/Nifalnasar/netwrk/assets/141356053/e5c314b9-0704-487c-ba46-5064ad101217">
 
 
 
