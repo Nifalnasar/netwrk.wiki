@@ -27,6 +27,62 @@ g) Stop Wireshark packet capture
 
 <img width="940" alt="1" src="https://github.com/Nifalnasar/netwrk/assets/141356053/dc3b1f7e-7411-4e77-b0eb-a75b5acb997b">
 
+2. Open the captured traffic file and given pcap file “dhcp” in Wireshark to answer the following questions. 
+
+a) Are DHCP messages sent over UDP or TCP?
+   
+   DHCP messages send over UDP
+
+<img width="943" alt="2a" src="https://github.com/Nifalnasar/netwrk/assets/141356053/ecdfbc05-a6d6-4d7d-b081-c794c43c97c7">
+
+b) Draw a timing datagram illustrating the sequence of the first four-packet Discover/Offer/Request/ACK DHCP exchange between the client and server.For each packet, indicated the source and destination port numbers.
+
+<img width="960" alt="2b" src="https://github.com/Nifalnasar/netwrk/assets/141356053/274a2fde-96cb-44c7-a119-0375a0cb89a6">
+
+c) What is the link-layer (e.g., Ethernet) address of your host?
+
+<img width="907" alt="2c" src="https://github.com/Nifalnasar/netwrk/assets/141356053/25c09df7-951f-4ee5-b293-b51050d77551">
+
+d) What values in the DHCP discover message differentiate this message from the DHCP request message?
+
+
+
+
+
+e) What is the value of the Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP messages? What are the values of the 
+Transaction-ID in the second set (Request/ACK) set of DHCP messages? What is the purpose of the Transaction-ID field?
+
+<img width="958" alt="2ea" src="https://github.com/Nifalnasar/netwrk/assets/141356053/610d43b3-1511-4dc7-84ed-ff27f11e147b">
+
+<img width="844" alt="2eb" src="https://github.com/Nifalnasar/netwrk/assets/141356053/2371e08e-8d80-43a6-8a11-45d8dba7a9fa">
+
+Purpose: The transaction ID is diﬀerent so that the host can diﬀerentiate between diﬀerent requests made by the user. They help avoid duplicate conversions.
+
+f) A host uses DHCP to obtain an IP address, among other things. But a host’s IP address is not confirmed until the end of the four-message exchange! If the IP address is not set until the end of the four-message exchange, then what values are used in the IP datagrams in the four-message exchange? For each of the four DHCP messages (Discover/Offer/Request/ACK DHCP), indicate the source and destination IP addresses that are carried in the encapsulating IP datagram.
+
+<img width="746" alt="2f" src="https://github.com/Nifalnasar/netwrk/assets/141356053/2d31eac6-e0ac-4383-95b4-1bc4c0c209df">
+
+g) What is the IP address of your DHCP server?
+
+10.11.139.91
+
+h) What IP address is the DHCP server offering to your host in the DHCP Offer message? Indicate which DHCP message contains the offered DHCP address.
+
+ 
+i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so what is the IP address of the agent?
+
+j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
+
+k) In the DHCP trace file, the DHCP server offers a specific IP address to the client. In the client’s response to the first server OFFER message, does the client accept this IP address? Where in the client’s RESPONSE is the client’s requested address?
+
+l) Explain the purpose of the lease time. How long is the lease time in your 
+experiment?
+
+m) What is the purpose of the DHCP release message? Does the DHCP server issue an acknowledgment of receipt of the client’s DHCP request? What 
+would happen if the client’s DHCP release message is lost?
+
+n) Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the purpose of those ARP packets
+
 
 
 
