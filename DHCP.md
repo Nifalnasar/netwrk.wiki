@@ -45,8 +45,9 @@ c) What is the link-layer (e.g., Ethernet) address of your host?
 
 d) What values in the DHCP discover message differentiate this message from the DHCP request message?
 
+<img width="937" alt="2ca" src="https://github.com/Nifalnasar/netwrk/assets/141356053/1e382dac-7101-40a9-9f4f-7c07e722e60e">
 
-
+<img width="935" alt="2cb" src="https://github.com/Nifalnasar/netwrk/assets/141356053/60b04c0f-6ed4-4296-a883-bcfc9472c7b8">
 
 
 e) What is the value of the Transaction-ID in each of the first four (Discover/Offer/Request/ACK) DHCP messages? What are the values of the 
