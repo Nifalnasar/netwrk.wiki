@@ -85,15 +85,27 @@ The subnet mask line tells the client which subnet mask to use. The router line 
 
 k) In the DHCP trace file, the DHCP server offers a specific IP address to the client. In the client’s response to the first server OFFER message, does the client accept this IP address? Where in the client’s RESPONSE is the client’s requested address?
 
-l) Explain the purpose of the lease time. How long is the lease time in your 
-experiment?
+The client accepts the IP address given in the oﬀer message within the request message. After being oﬀered the IP address 192.168.1.101 in the oﬀer message, my client sent back a message further requesting that speciﬁc IP address.
+
+l) Explain the purpose of the lease time. How long is the lease time in your experiment?
+
+The purpose of lease time is to tell the client how long they can use the speciﬁc IP address assigned by the server before they will have to be assigned a new one."!The lease time in my experiment is 86400 seconds or 1 day
+
+<img width="420" alt="2l" src="https://github.com/Nifalnasar/netwrk/assets/141356053/8081c330-a3ca-451e-9214-5ce577cda069">
 
 m) What is the purpose of the DHCP release message? Does the DHCP server issue an acknowledgment of receipt of the client’s DHCP request? What 
 would happen if the client’s DHCP release message is lost?
 
+The purpose of the release message is to release the IP address back to the server. "!There is no veriﬁcation that the release message has been received by the server."! If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients lease on the address expires.
+
 n) Clear the DHCP filter from your Wireshark window. Were any ARP packets sent or received during the DHCP packet-exchange period? If so, explain the purpose of those ARP packets
 
+Yes, ARP packets are sent during the DGCP packet-exchange period.
 
+<img width="946" alt="2n2" src="https://github.com/Nifalnasar/netwrk/assets/141356053/225d5e82-ce8c-4b4a-9f18-f802da5d6b0a">
+
+To obtain a specific MAC address when an IP address is known, by broadcasting an ARP request message to all devices on a particular Ethernet network
+To use the gathered information to create a viewable table of IP address to MAC address mappings
 
 
 
