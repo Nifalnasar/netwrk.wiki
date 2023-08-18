@@ -68,10 +68,20 @@ g) What is the IP address of your DHCP server?
 
 h) What IP address is the DHCP server offering to your host in the DHCP Offer message? Indicate which DHCP message contains the offered DHCP address.
 
- 
+<img width="952" alt="2h" src="https://github.com/Nifalnasar/netwrk/assets/141356053/037354fe-3b1c-4dd3-b95e-66c92fa8f70a">
+
+<img width="946" alt="2h2" src="https://github.com/Nifalnasar/netwrk/assets/141356053/c65201ce-6250-4103-8f4f-d642350a0d6f">
+
+
 i) In the example screenshot in this assignment, there is no relay agent between the host and the DHCP server. What values in the trace indicate the absence of a relay agent? Is there a relay agent in your experiment? If so what is the IP address of the agent?
 
+There is no relay agent in our experiment, the value that relay agent indicates is 0.0.0.0
+
+The DHCP relay agent is any TCP/IP host which is used to forward requests and replies between the DHCP server and client when the server is present on a different network.
+
 j) Explain the purpose of the router and subnet mask lines in the DHCP offer message.
+
+The subnet mask line tells the client which subnet mask to use. The router line indicates where the client should send messages by default.
 
 k) In the DHCP trace file, the DHCP server offers a specific IP address to the client. In the client’s response to the first server OFFER message, does the client accept this IP address? Where in the client’s RESPONSE is the client’s requested address?
 
