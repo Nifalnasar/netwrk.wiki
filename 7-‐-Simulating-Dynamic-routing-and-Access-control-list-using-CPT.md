@@ -35,3 +35,6 @@ Router Access through other network laptop
 ![image](https://github.com/Nifalnasar/netwrk/assets/141356053/cbae0fb0-0e85-4eba-8286-8cb7781874e7)
 
 4. Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/39497862-95e1-4067-af99-71addfced78c)
+
