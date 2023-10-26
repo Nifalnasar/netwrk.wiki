@@ -40,6 +40,34 @@ After changing tun as the prefix of the interface as my name
 
 ![image](https://github.com/Nifalnasar/netwrk/assets/141356053/4c134a90-b5e0-4c2c-ad7f-14be3f3057e2)
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/610f2dba-846b-4848-8b98-f597ab608af2)
+
+3.2 Task 2.b: Set up the TUN Interface
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/56fbc1d4-ded9-48cc-8e6a-bbe54845f45d)
+
+After running the two commands,run the "ip address" command again we can notice that ip address are assigned
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/cd9e0090-e649-494f-b320-08e3b382f06a)
+
+Task 2.c: Read from the TUN Interface
+
+
+
+• On Host U, ping a host in the 192.168.53.0/24 network. What are printed out by the tun.py program? What has happened? Why?
+
+The tun interface 192.168.53.99 is sending ICMP packets to the host queried 192.168.53.1. This happens because when the host is pinged, the ICMP packet would be sent through the TUN interfaceas it is in the same subnet.
+
+• On Host U, ping a host in the internal network 192.168.60.0/24, Does tun.py print out anything? Why?
+
+Nothing is printed when ping is invoked to the 192.168.60.1. This is because the host is in an internal network, and the sent packets would not be passed to the tun interface. Since tun.py only prints when the packets are received, tun.py did not print anything in this scenario.
+
+Task 2.d: Write to the TUN Interface
+
+Yes, this packet is an ICMP echo request packet
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/74cf295f-8148-463f-a060-52b70c22ab7c)
+
 
 
 
