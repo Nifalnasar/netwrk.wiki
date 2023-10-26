@@ -52,6 +52,7 @@ After running the two commands,run the "ip address" command again we can notice 
 
 Task 2.c: Read from the TUN Interface
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/468c49b3-12ed-4029-8f70-71a7b47f9ab2)
 
 
 • On Host U, ping a host in the 192.168.53.0/24 network. What are printed out by the tun.py program? What has happened? Why?
