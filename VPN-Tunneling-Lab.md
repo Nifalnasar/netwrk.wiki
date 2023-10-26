@@ -1,4 +1,5 @@
-Task 1
+Task 1: Network Setup We need at least three VMs:
+
 
 ![image](https://github.com/Nifalnasar/netwrk/assets/141356053/9b95bd0a-dabd-4e1e-81e1-626d22ef3846)
 
