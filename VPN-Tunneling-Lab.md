@@ -77,6 +77,7 @@ Yes, this packet is an ICMP echo request packet
 
 After changing tun as the prefix of the interface as my name
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/263a2e9c-4f7d-4631-a20c-884f2adb067d)
 
 ![image](https://github.com/Nifalnasar/netwrk/assets/141356053/f261510e-cc60-4c2b-aa5e-0bf53619643d)
 
