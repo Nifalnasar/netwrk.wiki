@@ -83,9 +83,126 @@ After changing tun as the prefix of the interface as my name
 
 3.2 Task 2.b: Set up the TUN Interface
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/401b8ec0-260e-4a9c-836d-2028b3d0fc55)
 
+After running the two commands,run the "ip address" command again we can notice that ip address are assigned
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/93ac4c34-9b04-4486-a180-7743fd0009e3)
 
+Task 2.d: Write to the TUN Interface
 
+Yes,this packet is an ICMP echo request packet
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/b5101ae7-6f55-4bb4-8f94-e71c3c2eb5de)
+
+Task 3: Send the IP Packet to VPN Server Through a Tunnel
+
+After modifing the code
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/263a2e9c-4f7d-4631-a20c-884f2adb067d)
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/0d7c8efe-5f36-4dfe-a52a-4f19e92fd6fb)
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/8bac06bf-ba51-416e-b09c-34b2741d8ca5)
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/4c4a38e1-ce9a-44e0-9e36-11c2a3e33f24)
+
+Task 4: Set Up the VPN Server
+
+Please modify tun_server.py, so it can do the following:
+
+Create a TUN interface and configure it.
+```
+#!/usr/bin/python3
+
+import fcntl
+import struct
+import os
+from scapy.all import *
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_TAP = 0x0002
+IFF_NO_PI = 0x1000
+# The IP address is set so that it is on the same subnet
+# This is not the IP address that is set on the tun_client
+TUN_IP = "192.168.53.98"
+
+# Create the tun interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+# The tun interface name should match the name set on the tun_client
+ifr = struct.pack('16sH', b'Ananthan%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Set up the tun interface
+os.system("ip addr add {}/24 dev {}".format(TUN_IP, ifname))
+os.system("ip link set dev {} up".format(ifname))
+
+IP_A = "0.0.0.0"
+PORT = 9090
+
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock.bind((IP_A, PORT))
+
+while True:
+  data, (ip, port) = sock.recvfrom(2048)
+  print("{}:{} --> {}:{}".format(ip, port, IP_A, PORT))
+  pkt = IP(data)
+  print("Inside: {} --> {}".format(pkt.src, pkt.dst))
+```
+* Get the data from the socket interface; treat the received data as an IP packet.
+
+* Write the packet to the TUN interface
+
+```
+#!/usr/bin/python3
+
+import fcntl
+import struct
+import os
+from scapy.all import *
+
+TUNSETIFF = 0x400454ca
+IFF_TUN = 0x0001
+IFF_TAP = 0x0002
+IFF_NO_PI = 0x1000
+# The IP address is set so that it is on the same subnet
+# This is not the IP address that is set on the tun_client
+TUN_IP = "192.168.53.98"
+
+# Create the tun interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+# The tun interface name should match the name set on the tun_client
+ifr = struct.pack('16sH', b'uk%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+# Set up the tun interface
+os.system("ip addr add {}/24 dev {}".format(TUN_IP, ifname))
+os.system("ip link set dev {} up".format(ifname))
+
+IP_A = "0.0.0.0"
+PORT = 9090
+
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+# bind the socket to the specified port
+sock.bind((IP_A, PORT))
+
+while True:
+  data, (ip, port) = sock.recvfrom(2048)
+  print("{}:{} --> {}:{}".format(ip, port, IP_A, PORT))
+  # treat the received data as an IP packet
+  pkt = IP(data)
+  os.write(tun, bytes(pkt))
+
+```
+Before running the modified tun server.py, we need to enable the IP forwarding. Unless specifically configured, a computer will only act as a host, not as a gateway. VPN Server needs to forward packets between the private network and the tunnel, so it needs to function as a gateway. We need to enable the IP forwarding for a computer to behave like a gateway. IP forwarding can be enabled using the following command:
 
 
