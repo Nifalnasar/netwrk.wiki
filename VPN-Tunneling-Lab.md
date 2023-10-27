@@ -69,6 +69,19 @@ Yes, this packet is an ICMP echo request packet
 
 ![image](https://github.com/Nifalnasar/netwrk/assets/141356053/74cf295f-8148-463f-a060-52b70c22ab7c)
 
+3.1 Task 2.a: Name of the Interface
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/d10f9d82-e652-4028-9f93-f8de4ac33ccd)
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/41a4e6b6-add1-41ff-b2e7-9b937340a09b)
+
+After changing tun as the prefix of the interface as my name
+
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/f261510e-cc60-4c2b-aa5e-0bf53619643d)
+
+3.2 Task 2.b: Set up the TUN Interface
+
 
 
 
