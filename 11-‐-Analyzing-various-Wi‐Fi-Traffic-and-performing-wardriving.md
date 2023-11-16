@@ -80,17 +80,55 @@ a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
 
 Beacon Frame
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/e04c6020-9b63-404d-b316-b1521b4a9322)
+
 Probe Response
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/7bc7282f-06b3-4a0a-b8c0-50dbcc3f5bee)
 
 Acknowledgement
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/eaf3118e-25c2-4f42-813a-19f8e1f7948a)
+
 Authentication
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/a2359c2c-7a24-4fc5-aa77-2aa28ce03b4c)
 
 Request Identity
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/41719be0-f251-42e4-957f-cb7fde5b0c73)
+
 Response Identity
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/57c945ec-7584-4dba-a3f4-81884fe9f359)
 
 4 Way handshake
 
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/9f2a320f-f465-420c-8719-120f04710cb8)
+
 Start
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/1197b2a4-b349-41c3-ac2e-ce8356e4be00)
+
+f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
+
+The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+WPA2-Personal
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/766ce573-a355-4183-b24e-4e439cd8ca71)
+
+WPA2-Enterprise
+
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/7311b4ed-971e-4e7c-b71c-7509e4693746)
+
+Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+
+
+We are able to see the latitude and longitude location of the Access Point.
+We are also able to see the Channel in which the Access Point is broadcasting the beacons.
+We are able to see the AuthMode and MAC address of the Access Point.
+The KML file was imported to Google Earth and the location of the different access points were seen in the map.
+
+https://shrimadhavuk.gitlab.io/21CY681/Experiment%2011/image-22.png
  
