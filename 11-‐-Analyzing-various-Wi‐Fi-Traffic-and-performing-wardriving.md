@@ -124,11 +124,13 @@ WPA2-Enterprise
 
 Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
 
+[3. WigleWifi.CSV.csv](https://github.com/Nifalnasar/netwrk/files/13380294/3.WigleWifi.CSV.csv)
 
 We are able to see the latitude and longitude location of the Access Point.
 We are also able to see the Channel in which the Access Point is broadcasting the beacons.
 We are able to see the AuthMode and MAC address of the Access Point.
 The KML file was imported to Google Earth and the location of the different access points were seen in the map.
 
-https://shrimadhavuk.gitlab.io/21CY681/Experiment%2011/image-22.png
+![image](https://github.com/Nifalnasar/netwrk/assets/141356053/90adecff-3098-4218-9384-91fb528550b7)
+
  
